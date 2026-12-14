@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre o Sistema - Sistema Acadêmico</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="logo">
+            <h3>SysDev</h3>
+        </div>
+        <nav class="menu">
+            <a href="dashboard.html">Início</a>
+            <a href="cadastro.html">Cadastrar Aluno</a>
+            <a href="listagem.html">Listar Alunos</a>
+            <a href="backup.html">Backup / Dados</a>
+            <a href="sobre.html" class="ativo">Sobre o Sistema</a>
+        </nav>
+        <button id="btnSair" class="btn-sair">Sair</button>
+    </aside>
+
+    <main class="conteudo">
+        <header>
+            <h1>Sobre o Sistema</h1>
+            <span id="boasVindas">Olá, Usuário</span>
+        </header>
+
+        <section class="painel-box sobre-texto">
+            <p>
+                O <strong>SysDev</strong> é um sistema acadêmico desenvolvido para gerenciar o cadastro e a consulta de alunos de forma simples e direta no navegador.
+            </p>
+            <p><strong>Recursos implementados:</strong></p>
+            <ul class="sobre-lista">
+                <li>Autenticação de usuário com proteção de páginas internas.</li>
+                <li>Painel principal com contagem em tempo real de alunos cadastrados.</li>
+                <li>Cadastro, pesquisa e exclusão de registros.</li>
+                <li>Persistência de dados utilizando <strong>LocalStorage</strong> (sem necessidade de banco de dados externo).</li>
+            </ul>
+            <p><strong>Tecnologias utilizadas:</strong> HTML5, CSS3 e JavaScript puro.</p>
+        </section>
+    </main>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>

@@ -9,6 +9,7 @@ body {
     display: flex;
     min-height: 100vh;
     background-color: #f1f5f9;
+    color: #0f172a;
 }
 
 .sidebar {
@@ -18,6 +19,7 @@ body {
     display: flex;
     flex-direction: column;
     padding: 1.5rem;
+    flex-shrink: 0;
 }
 
 .logo h3 {
@@ -56,6 +58,7 @@ body {
     border-radius: 6px;
     cursor: pointer;
     font-weight: bold;
+    transition: 0.2s;
 }
 
 .btn-sair:hover {
@@ -76,19 +79,201 @@ header {
     border-bottom: 1px solid #cbd5e1;
 }
 
+header span {
+    color: #334155;
+    font-weight: bold;
+}
+
 .cards {
     display: flex;
     gap: 1.5rem;
+    flex-wrap: wrap;
 }
 
 .card {
     background: white;
     padding: 1.5rem;
     border-radius: 8px;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
     min-width: 220px;
 }
 
 .card h3 {
-    
+    font-size: 1rem;
+    color: #64748b;
+    margin-bottom: 0.75rem;
+}
+
+.card p {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #0f172a;
+}
+
+.card p.status-ok {
+    font-size: 1.1rem;
+    color: #16a34a;
+}
+
+.painel-box {
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    max-width: 800px;
+}
+
+.painel-box.largo {
+    max-width: 100%;
+}
+
+.form-group {
+    margin-bottom: 1.2rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.4rem;
+    color: #334155;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 1rem;
+    background-color: #ffffff;
+}
+
+.btn-primario {
+    padding: 0.8rem 1.5rem;
+    background-color: #1d1d1d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-primario:hover {
+    background-color: #535353;
+}
+
+.mensagem-sucesso {
+    margin-top: 1rem;
+    color: #16a34a;
+    font-weight: bold;
+}
+
+.barra-busca {
+    margin-bottom: 1.5rem;
+    max-width: 350px;
+}
+
+.barra-busca input {
+    width: 100%;
+    padding: 0.7rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 0.95rem;
+}
+
+.tabela {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tabela th,
+.tabela td {
+    text-align: left;
+    padding: 0.9rem 1rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.tabela th {
+    background-color: #f8fafc;
+    color: #334155;
+    font-weight: bold;
+}
+
+.tabela tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+.btn-excluir {
+    padding: 0.4rem 0.8rem;
+    background-color: #ef4444;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+.btn-excluir:hover {
+    background-color: #dc2626;
+}
+
+.vazio {
+    text-align: center;
+    color: #64748b;
+    padding: 2rem;
+}
+
+.sobre-texto p {
+    color: #334155;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+.sobre-lista {
+    margin: 1rem 0 1.5rem 1.5rem;
+    color: #334155;
+    line-height: 1.8;
+}
+
+.mensagem-erro {
+    margin-top: 1rem;
+    color: #f71622;
+    font-weight: bold;
+}
+
+.backup-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 1.5rem;
+    max-width: 1000px;
+}
+
+.backup-grid h2 {
+    font-size: 1.25rem;
+    color: #0f172a;
+    margin-bottom: 0.75rem;
+}
+
+.descricao-secao {
+    color: #475569;
+    line-height: 1.5;
+    margin-bottom: 1.25rem;
+    font-size: 0.95rem;
+}
+
+.info-registros {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    padding: 0.85rem 1rem;
+    border-radius: 6px;
+    color: #334155;
+    margin-bottom: 1.5rem;
+}
+
+.input-arquivo {
+    background-color: #f8fafc;
+    cursor: pointer;
 }

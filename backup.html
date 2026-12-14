@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Backup e Dados - Sistema Acadêmico</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="logo">
+            <h3>SysDev</h3>
+        </div>
+        <nav class="menu">
+            <a href="dashboard.html">Início</a>
+            <a href="cadastro.html">Cadastrar Aluno</a>
+            <a href="listagem.html">Listar Alunos</a>
+            <a href="backup.html" class="ativo">Backup / Dados</a>
+            <a href="sobre.html">Sobre o Sistema</a>
+        </nav>
+        <button id="btnSair" class="btn-sair">Sair</button>
+    </aside>
+
+    <main class="conteudo">
+        <header>
+            <h1>Backup e Restauração</h1>
+            <span id="boasVindas">Olá, Usuário</span>
+        </header>
+
+        <section class="backup-grid">
+            <div class="painel-box">
+                <h2>Exportar Banco (.json)</h2>
+                <p class="descricao-secao">
+                    Salve todos os alunos cadastrados no navegador em um arquivo <strong>.json</strong> para guardar na pasta do projeto.
+                </p>
+                <p class="info-registros">
+                    Registros prontos para exportação: <strong id="totalBackup">0</strong>
+                </p>
+                <button type="button" id="btnExportar" class="btn-primario">Baixar banco_alunos.json</button>
+            </div>
+
+            <div class="painel-box">
+                <h2>Importar Banco (.json)</h2>
+                <p class="descricao-secao">
+                    Selecione um arquivo <strong>.json</strong> válido para carregar os dados no sistema.
+                </p>
+
+                <div class="form-group">
+                    <label for="arquivoJson">Arquivo JSON</label>
+                    <input type="file" id="arquivoJson" accept=".json" class="input-arquivo">
+                </div>
+
+                <div class="form-group">
+                    <label for="modoImportacao">Modo de importação</label>
+                    <select id="modoImportacao">
+                        <option value="mesclar">Mesclar (adicionar novos e ignorar RAs já existentes)</option>
+                        <option value="substituir">Substituir (apagar dados atuais e usar o arquivo)</option>
+                    </select>
+                </div>
+
+                <button type="button" id="btnImportar" class="btn-primario">Carregar Arquivo</button>
+                <p id="mensagemBackup"></p>
+            </div>
+        </section>
+    </main>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>

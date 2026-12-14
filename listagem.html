@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listar Alunos - Sistema Acadêmico</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="logo">
+            <h3>SysDev</h3>
+        </div>
+        <nav class="menu">
+            <a href="dashboard.html">Início</a>
+            <a href="cadastro.html">Cadastrar Aluno</a>
+            <a href="listagem.html" class="ativo">Listar Alunos</a>
+            <a href="backup.html">Backup / Dados</a>
+            <a href="sobre.html">Sobre o Sistema</a>
+        </nav>
+        <button id="btnSair" class="btn-sair">Sair</button>
+    </aside>
+
+    <main class="conteudo">
+        <header>
+            <h1>Lista de Alunos</h1>
+            <span id="boasVindas">Olá, Usuário</span>
+        </header>
+
+        <section class="painel-box largo">
+            <div class="barra-busca">
+                <input type="text" id="buscaAluno" placeholder="Buscar por nome, matrícula ou curso...">
+            </div>
+
+            <table class="tabela">
+                <thead>
+                    <tr>
+                        <th>Matrícula</th>
+                        <th>Nome</th>
+                        <th>E-mail</th>
+                        <th>Curso</th>
+                        <th>Turma</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody id="tabelaAlunos">
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
